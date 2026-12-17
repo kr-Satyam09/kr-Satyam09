@@ -81,13 +81,13 @@
     <a href="https://www.linkedin.com/in/satyamkumar-ds">
       <img src="https://img.shields.io/badge/LinkedIn-0d1424?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
     </a>
-    <a href="mailto:YOUR_EMAIL@gmail.com">
+    <a href="satyamkr7459@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-0d1424?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" />
     </a>
-    <a href="https://www.kaggle.com/YOUR_HANDLE">
+    <a href="https://www.kaggle.com/ksatyam0216">
       <img src="https://img.shields.io/badge/Kaggle-0d1424?style=for-the-badge&logo=kaggle&logoColor=20BEFF" alt="Kaggle" />
     </a>
-    <a href="https://leetcode.com/u/YOUR_HANDLE">
+    <a href="https://leetcode.com/u/satyamkr0808/">
       <img src="https://img.shields.io/badge/LeetCode-0d1424?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
     </a>
     <a href="https://github.com/kr-Satyam09">
